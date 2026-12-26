@@ -1,0 +1,60 @@
+degisken,kategori,musteri_adedi,bad_cnt,good_cnt,portfoy_payi_yuzde,temerrut_orani_yuzde,woe,iv_katkisi
+age_band,<25,2414,320,2094,4.02,13.26,-0.5539,0.0156
+age_band,25-34,14178,1480,12698,23.63,10.44,-0.283,0.0213
+age_band,35-44,16559,1404,15155,27.6,8.48,-0.0534,0.0008
+age_band,45-54,13593,956,12637,22.66,7.03,0.1492,0.0047
+age_band,55+,13256,684,12572,22.09,5.16,0.4788,0.0415
+employment_band,<1 yil,5455,626,4829,9.09,11.48,-0.3894,0.0162
+employment_band,1-3 yil,12024,1368,10656,20.04,11.38,-0.3797,0.0339
+employment_band,3-5 yil,9120,854,8266,15.2,9.36,-0.1624,0.0043
+employment_band,5-10 yil,12752,947,11805,21.25,7.43,0.0906,0.0017
+employment_band,10+ yil,9871,493,9378,16.45,4.99,0.5132,0.035
+employment_band,Emekli / Calismiyor (Anomali),10778,556,10222,17.96,5.16,0.4791,0.0338
+name_education_type,Secondary / secondary special,42625,3779,38846,71.04,8.87,-0.1019,0.0077
+name_education_type,Higher education,14520,806,13714,24.2,5.55,0.4016,0.033
+name_education_type,Incomplete higher,2072,171,1901,3.45,8.25,-0.0261,0.0
+name_education_type,Lower secondary,754,88,666,1.26,11.67,-0.4129,0.0026
+name_education_type,Academic degree,29,0,29,0.05,0.0,1.6456,0.0007
+code_gender,F,39465,2751,36714,65.77,6.97,0.1589,0.0155
+code_gender,M,20534,2093,18441,34.22,10.19,-0.2564,0.025
+code_gender,XNA,1,0,1,0.0,0.0,-1.3335,0.0001
+name_income_type,Working,30965,2983,27982,51.61,9.63,-0.1932,0.0209
+name_income_type,Commercial associate,13969,1067,12902,23.28,7.64,0.0604,0.0008
+name_income_type,Pensioner,10775,555,10220,17.96,5.15,0.4806,0.034
+name_income_type,State servant,4279,237,4042,7.13,5.54,0.4028,0.0098
+name_income_type,Student,4,0,4,0.01,0.0,-0.2344,0.0
+name_income_type,Unemployed,4,1,3,0.01,25.0,-1.5844,0.0004
+name_income_type,Maternity leave,2,1,1,0.0,50.0,-2.4317,0.0007
+name_income_type,Businessman,2,0,2,0.0,0.0,-0.8222,0.0
+dpd_bucket_label,0 DPD (Hic Gecikmedi),26651,1816,24835,44.42,6.81,0.1832,0.0138
+dpd_bucket_label,1-30 DPD,26556,2429,24127,44.26,9.15,-0.1366,0.0087
+dpd_bucket_label,31-60 DPD,2008,218,1790,3.35,10.86,-0.3269,0.0041
+dpd_bucket_label,61-90 DPD,318,40,278,0.53,12.58,-0.4937,0.0016
+dpd_bucket_label,90+ DPD,1385,140,1245,2.31,10.11,-0.2472,0.0016
+dpd_bucket_label,Taksit Gecmisi Yok,3082,201,2881,5.14,6.52,0.2302,0.0025
+late_streak_band,0 (Hic Gecikmedi),26644,1816,24828,44.41,6.82,0.1829,0.0138
+late_streak_band,1 (Tekil Gecikme),13277,1170,12107,22.13,8.81,-0.0956,0.0021
+late_streak_band,2-3 Ardisik Gecikme,9223,890,8333,15.37,9.65,-0.1957,0.0064
+late_streak_band,4-6 Ardisik Gecikme,4819,495,4324,8.03,10.27,-0.265,0.0063
+late_streak_band,7+ Ardisik Gecikme,2955,272,2683,4.92,9.2,-0.1435,0.0011
+late_streak_band,Taksit Gecmisi Yok,3082,201,2881,5.14,6.52,0.2302,0.0025
+cc_util_band,0% (Karti Kullanmamis),5151,281,4870,8.58,5.46,0.4201,0.0127
+cc_util_band,1% - 30% (Dusuk),3773,238,3535,6.29,6.31,0.2658,0.004
+cc_util_band,31% - 60% (Orta),3675,320,3355,6.12,8.71,-0.0825,0.0004
+cc_util_band,61% - 85% (Yuksek),2573,310,2263,4.29,12.05,-0.4446,0.0102
+cc_util_band,85%+ (Kritik / Limit Sinirinda),1507,282,1225,2.51,18.71,-0.9636,0.0347
+cc_util_band,Kredi Karti Gecmisi Yok,43321,3413,39908,72.2,7.88,0.0266,0.0005
+bureau_debt_band,0x (Aktif Dis Borc Yok),15624,910,14714,26.04,5.82,0.3507,0.0277
+bureau_debt_band,0 - 1x Gelir (Dusuk),9182,685,8497,15.3,7.46,0.0856,0.0011
+bureau_debt_band,1 - 3x Gelir (Orta),10180,859,9321,16.97,8.44,-0.0482,0.0004
+bureau_debt_band,3 - 6x Gelir (Yuksek),7393,660,6733,12.32,8.93,-0.1099,0.0016
+bureau_debt_band,6x+ Gelir (Asiri Borclu),9021,880,8141,15.04,9.76,-0.2077,0.0071
+bureau_debt_band,Dis Buro Kaydi Yok,8600,850,7750,14.33,9.88,-0.2222,0.0078
+prev_refusal_band,0% (Hic Reddedilmedi),37170,2635,34535,61.95,7.09,0.1407,0.0116
+prev_refusal_band,1% - 25% (Dusuk Ret),9245,697,8548,15.41,7.54,0.0742,0.0008
+prev_refusal_band,25% - 50% (Orta Ret),8229,969,7260,13.72,11.78,-0.4186,0.0286
+prev_refusal_band,50%+ (Yuksek Ret),2152,335,1817,3.59,15.57,-0.7416,0.0269
+prev_refusal_band,Gecmis Basvuru Yok,3204,208,2996,5.34,6.49,0.2351,0.0027
+risk_segment,Low Risk,17466,844,16622,29.11,4.83,0.5479,0.0697
+risk_segment,Medium Risk,24441,1775,22666,40.74,7.26,0.1146,0.0051
+risk_segment,High Risk,18093,2225,15868,30.15,12.3,-0.4679,0.0803

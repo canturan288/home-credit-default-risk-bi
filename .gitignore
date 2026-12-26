@@ -1,0 +1,20 @@
+# Veri dosyaları (büyük CSV/ZIP dosyaları Git'e gönderilmez; docs/statistical_validation/ CSV'leri dahil edilir)
+data/raw/
+data/sampled/
+data/gold/
+*.zip
+
+# Python ortamı ve önbellek
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Gizli bilgiler / ortam değişkenleri
+.env
+kaggle.json
+
+# OS dosyaları
+.DS_Store
+Thumbs.db

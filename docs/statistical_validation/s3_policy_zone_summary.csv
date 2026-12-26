@@ -1,0 +1,7 @@
+matris,karar_bolgesi,hucre_adedi,musteri_adedi,portfoy_payi_yuzde,temerrut_adedi,batik_payi_yuzde,ort_temerrut_orani_yuzde
+Matris 1: employment_band x prev_refusal_band,Otomatik Onay (<6%),8,18450,30.75,858,17.71,4.65
+Matris 1: employment_band x prev_refusal_band,Manuel Inceleme (6-12%),15,36107,60.18,3134,64.7,8.68
+Matris 1: employment_band x prev_refusal_band,Yuksek Risk / Ret (12%+),7,5443,9.07,852,17.59,15.65
+Matris 2: ext_source_2 x prev_refusal_band,Otomatik Onay (<6%),7,22909,38.18,976,20.15,4.26
+Matris 2: ext_source_2 x prev_refusal_band,Manuel Inceleme (6-12%),12,22208,37.01,1718,35.47,7.74
+Matris 2: ext_source_2 x prev_refusal_band,Yuksek Risk / Ret (12%+),6,14883,24.8,2150,44.38,14.45

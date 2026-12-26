@@ -1,0 +1,12 @@
+degisken,kategori_sayisi,IV,IV_yorum,chi2_stat,dof,p_value,cramers_v,tip
+employment_band,6,0.1249,Orta (0.10-0.30),539.06,5,2.941284646589157e-114,0.0948,Tekil Degisken
+age_band,5,0.084,Zayif (0.02-0.10),369.35,4,1.1625040830243674e-78,0.0785,Tekil Degisken
+prev_refusal_band,5,0.0705,Zayif (0.02-0.10),377.67,4,1.8584142459450217e-80,0.0793,Tekil Degisken
+name_income_type,8,0.0666,Zayif (0.02-0.10),272.97,7,3.544677863603779e-55,0.0674,Tekil Degisken
+cc_util_band,6,0.0625,Zayif (0.02-0.10),352.25,5,5.724384488254189e-74,0.0766,Tekil Degisken
+bureau_debt_band,6,0.0456,Zayif (0.02-0.10),192.57,5,1.1002045854420497e-39,0.0567,Tekil Degisken
+name_education_type,5,0.044,Zayif (0.02-0.10),176.32,4,4.592883618155268e-37,0.0542,Tekil Degisken
+code_gender,3,0.0407,Zayif (0.02-0.10),189.03,2,8.965166214506881e-42,0.0561,Tekil Degisken
+dpd_bucket_label,6,0.0323,Zayif (0.02-0.10),145.56,5,1.1767397462334167e-29,0.0493,Tekil Degisken
+late_streak_band,6,0.0321,Zayif (0.02-0.10),143.9,5,2.6449332882003066e-29,0.049,Tekil Degisken
+risk_segment,3,0.1551,Orta (0.10-0.30),703.9,2,1.4126855721503687e-153,0.1083,Kompozit Referans

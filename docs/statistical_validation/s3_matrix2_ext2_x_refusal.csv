@@ -1,0 +1,26 @@
+ext2_quartile,ext2_quartile_sort,prev_refusal_band,prev_refusal_sort,musteri_adedi,temerrut_adedi,portfoy_payi_yuzde,temerrut_orani_yuzde,karar_bolgesi,dusuk_orneklem_uyari
+Q1 (En Dusuk Skor),1,0% (Hic Reddedilmedi),1,9106,1151,15.18,12.64,Yuksek Risk / Ret (12%+),Hayir
+Q1 (En Dusuk Skor),1,1% - 25% (Dusuk Ret),2,2233,295,3.72,13.21,Yuksek Risk / Ret (12%+),Hayir
+Q1 (En Dusuk Skor),1,25% - 50% (Orta Ret),3,2337,452,3.9,19.34,Yuksek Risk / Ret (12%+),Hayir
+Q1 (En Dusuk Skor),1,50%+ (Yuksek Ret),4,616,163,1.03,26.46,Yuksek Risk / Ret (12%+),Hayir
+Q1 (En Dusuk Skor),1,Gecmis Basvuru Yok,5,678,76,1.13,11.21,Manuel Inceleme (6-12%),Hayir
+Q2 (Alt-Orta Skor),2,0% (Hic Reddedilmedi),1,9129,672,15.22,7.36,Manuel Inceleme (6-12%),Hayir
+Q2 (Alt-Orta Skor),2,1% - 25% (Dusuk Ret),2,2364,168,3.94,7.11,Manuel Inceleme (6-12%),Hayir
+Q2 (Alt-Orta Skor),2,25% - 50% (Orta Ret),3,2125,221,3.54,10.4,Manuel Inceleme (6-12%),Hayir
+Q2 (Alt-Orta Skor),2,50%+ (Yuksek Ret),4,585,88,0.98,15.04,Yuksek Risk / Ret (12%+),Hayir
+Q2 (Alt-Orta Skor),2,Gecmis Basvuru Yok,5,767,53,1.28,6.91,Manuel Inceleme (6-12%),Hayir
+Q3 (Ust-Orta Skor),3,0% (Hic Reddedilmedi),1,9423,500,15.7,5.31,Otomatik Onay (<6%),Hayir
+Q3 (Ust-Orta Skor),3,1% - 25% (Dusuk Ret),2,2356,143,3.93,6.07,Manuel Inceleme (6-12%),Hayir
+Q3 (Ust-Orta Skor),3,25% - 50% (Orta Ret),3,1917,171,3.2,8.92,Manuel Inceleme (6-12%),Hayir
+Q3 (Ust-Orta Skor),3,50%+ (Yuksek Ret),4,499,47,0.83,9.42,Manuel Inceleme (6-12%),Hayir
+Q3 (Ust-Orta Skor),3,Gecmis Basvuru Yok,5,773,46,1.29,5.95,Otomatik Onay (<6%),Hayir
+Q4 (En Yuksek Skor),4,0% (Hic Reddedilmedi),1,9435,306,15.72,3.24,Otomatik Onay (<6%),Hayir
+Q4 (En Yuksek Skor),4,1% - 25% (Dusuk Ret),2,2283,91,3.8,3.99,Otomatik Onay (<6%),Hayir
+Q4 (En Yuksek Skor),4,25% - 50% (Orta Ret),3,1839,124,3.06,6.74,Manuel Inceleme (6-12%),Hayir
+Q4 (En Yuksek Skor),4,50%+ (Yuksek Ret),4,446,36,0.74,8.07,Manuel Inceleme (6-12%),Hayir
+Q4 (En Yuksek Skor),4,Gecmis Basvuru Yok,5,966,32,1.61,3.31,Otomatik Onay (<6%),Hayir
+Eksik (NULL),5,0% (Hic Reddedilmedi),1,77,6,0.13,7.79,Manuel Inceleme (6-12%),Hayir
+Eksik (NULL),5,1% - 25% (Dusuk Ret),2,9,0,0.02,0.0,Otomatik Onay (<6%),Evet (n<30)
+Eksik (NULL),5,25% - 50% (Orta Ret),3,11,1,0.02,9.09,Manuel Inceleme (6-12%),Evet (n<30)
+Eksik (NULL),5,50%+ (Yuksek Ret),4,6,1,0.01,16.67,Yuksek Risk / Ret (12%+),Evet (n<30)
+Eksik (NULL),5,Gecmis Basvuru Yok,5,20,1,0.03,5.0,Otomatik Onay (<6%),Evet (n<30)
